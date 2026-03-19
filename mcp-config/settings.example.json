@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "design-agent": {
+      "command": "/path/to/design-agent/start.sh",
+      "args": []
+    }
+  }
+}

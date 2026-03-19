@@ -1,0 +1,13 @@
+# Secrets
+mcp-server/.env
+mcp-config/settings.json
+
+# Dependencies
+node_modules/
+mcp-server/node_modules/
+
+# Build output
+mcp-server/dist/
+
+# OS
+.DS_Store
